@@ -4,7 +4,6 @@
     Paleta de cores: 
     - #49a09d (verde água)
     - #5F2C82 (roxo escuro)
-
 */
 
 * {
@@ -14,31 +13,21 @@
     box-sizing: border-box;
 }
 
-body, html{
+body, html {
     background-color: #5F2C82;
     height: 100vh;
     width: 100vw;
 }
 
-main{
+main {
     position: relative;
     height: 100vh;
     width: 100vw;
 }
 
+/* ===== LOGIN ===== */
 
-
-
-
-section#login > div#imagem{
-    display: block;
-    background: #5F2C82 url(../imagens/pexels-willianjusten-35769284\ \(1\).jpg) no-repeat;
-    background-size: cover;
-    background-position: center left;
-    height: 200px;
-}
-
-section#login{
+section#login {
     position: absolute;
     background-color: white;
     width: 250px;
@@ -54,16 +43,22 @@ section#login{
     transition-timing-function: ease;
 }
 
-section#login > div#formulario{
+section#login > div#imagem {
     display: block;
-    padding: 10px
+    background: #5F2C82 url(../imagens/pexels-willianjusten-35769284\ \(1\).jpg) no-repeat;
+    background-size: cover;
+    background-position: center left;
+    height: 200px;
 }
 
+section#login > div#formulario {
+    display: block;
+    padding: 10px;
+}
 
+/* ===== FORMULÁRIO ===== */
 
-
-
-div#formulario > h1{
+div#formulario > h1 {
     text-align: center;
     margin-bottom: 10px;
 }
@@ -72,35 +67,13 @@ div#formulario > p {
     font-size: 0.8em;
 }
 
-label{
+label {
     display: none;
 }
 
-div.campo > span{
-    color: white;
-    font-size: 2em;
-    width: 36px;
-    padding: 5px;
-}
+/* ===== CAMPOS ===== */
 
-div.campo > input{
-    background-color: #89d8d6;
-    font-size: 1em;
-    width: calc(100% - 41px);
-    height: 100%;
-    transform: translateY(-12px);
-    border: 0px;
-    border-radius: 8px;
-    padding: 4px;
-}
-
-div.campo > input:focus-within{
-    background-color: white;
-}
-
-
-
-form > div.campo{
+form > div.campo {
     background-color: #5F2C82;
     display: block;
     width: 98%;
@@ -110,10 +83,34 @@ form > div.campo{
     margin: 5px 0px;
 }
 
-form > input[type=submit]{
+div.campo > span {
+    color: white;
+    font-size: 2em;
+    width: 36px;
+    padding: 5px;
+}
+
+div.campo > input {
+    background-color: #89d8d6;
+    font-size: 1em;
+    width: calc(100% - 41px);
+    height: 100%;
+    transform: translateY(-13px);
+    border: 0px;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+div.campo > input:focus-within {
+    background-color: white;
+}
+
+/* ===== BOTÕES ===== */
+
+form > input[type=submit] {
     display: block;
     font-size: 1em;
-    width:  98%;
+    width: 98%;
     height: 40px;
     background-color: #49a09d;
     color: white;
@@ -141,10 +138,6 @@ form > a.botao {
     text-decoration: none;
 }
 
-
-
-
-
 form > a.botao:hover {
     background-color: #6cd3cf;
 }
@@ -152,4 +145,3 @@ form > a.botao:hover {
 form > a.botao > span {
     font-size: 0.8em;
 }
-
